@@ -1,20 +1,17 @@
-> **🗄️ 项目已完成** · 最近提交：2025-12-24（约 9 个月前）
->
-> 课程期末作业，已结课，功能完整、代码保留作参考；**不再接受功能迭代与 Bug 修复**。
-
 <div align="center">
 
 # 🎬 电影评论情感分析系统
 
-**基于 BERT 的中文三分类情感分析 —— 从数据处理到 Web 演示的完整流水线**
-
-《期末大作业》课程项目 · 代码与结果保留作参考
-
-<sub>数据集：798 条影评语料 · 三分类（正面 / 负面 / 中性）</sub>
-
 **简体中文** · [English](README.en.md)
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3%20%C2%B7%20%E5%AE%9E%E9%AA%8C%E7%8F%AD%E9%A1%B9%E7%9B%AE-6e7681?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.10-3776AB?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-BERT-EE4C2C?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-Web%20Demo-000000?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+**基于 BERT 的中文电影评论三分类情感分析系统 —— 从数据处理、微调、评估到 Web 演示的完整课程工程**
+
 </div>
+
+> [!WARNING]
+> **维护状态：已归档 · 实验班项目（Archived · 25IFIEC）** — 深圳城市职业学院 25 级「智能·创造者创新实验班」课程/参赛留档项目，现已只读归档。核心主力项目请见 [Fish-under-sea 主页](https://github.com/Fish-under-sea)。
 
 ---
 

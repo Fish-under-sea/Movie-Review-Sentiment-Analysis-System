@@ -1,20 +1,17 @@
-> **🗄️ Project completed** · Last commit: 2025-12-24 (about 9 months ago)
->
-> A course final project, now that the course has ended. It is functionally complete and the code is kept for reference; **no further feature work or bug fixes are accepted**.
-
 <div align="center">
 
 # 🎬 Movie Review Sentiment Analysis System
 
-**BERT-based Chinese three-class sentiment analysis — a complete pipeline from data processing to a web demo**
-
-A *Final Project* course assignment · code and results kept for reference
-
-<sub>Dataset: 798 movie review samples · three classes (positive / negative / neutral)</sub>
-
 [简体中文](README.md) · **English**
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3%20%C2%B7%20%E5%AE%9E%E9%AA%8C%E7%8F%AD%E9%A1%B9%E7%9B%AE-6e7681?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.10-3776AB?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-BERT-EE4C2C?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-Web%20Demo-000000?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+**BERT-based Chinese movie review three-class sentiment analysis system — a complete coursework pipeline from data processing and fine-tuning to evaluation and web demo**
+
 </div>
+
+> [!WARNING]
+> **Maintenance Status: Archived · 25IFIEC Coursework** — Archived coursework / competition project from the Class of 2025 Smart Creator Experimental Class (25IFIEC), kept read-only for reference. For flagship projects, visit [Fish-under-sea](https://github.com/Fish-under-sea).
 
 ---
 
